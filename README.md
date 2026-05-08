@@ -18,3 +18,6 @@ Enterprise-style cloud data engineering pipeline using AWS S3 and Snowflake.
 
 ## Architecture
 CSV → S3 → Snowflake Stage → Raw Tables → Transformations → Analytics
+
+# Project Goal
+Demonstrate modern cloud data engineering and ETL modernization concepts.
